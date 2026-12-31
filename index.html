@@ -156,6 +156,33 @@ body.touch kbd{display:none}body.touch #ret b{width:58px;height:58px;left:-29px;
 @media(min-width:680px) and (max-height:345px) and (orientation:landscape){.corner #panel{right:max(78px,var(--sr))}} /* on a low screen an open menu reaches down there too */
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-iteration-count:1!important}#hurtd i{animation-duration:1s!important}#hitm.go{animation-duration:.28s!important}#hitm.ko{animation-duration:.55s!important}}
 
+/* ---- tablets: bigger text, and room for it. The marker "pad" comes from util.js; no phone and no computer ever has it ---- */
+.pad body{font-size:18px}.pad button{font-size:18px}.pad kbd{font-size:16px}
+.pad #load{font-size:22px}.pad #loadE{font-size:16px}.pad #loadGo{font-size:26px;min-height:68px}.pad #loadMore button{font-size:19px}.pad #busy{font-size:26px}.pad #busy.box{font-size:21px;width:min(520px,88vw)}
+.pad .bad{gap:9px}.pad .bad span{font-size:17px}
+.pad #hello{font-size:21px}.pad #tabs button{font-size:18px;min-width:100px;padding:10px 10px}.pad #tabs svg{width:28px;height:28px}.pad #tabs .fs{min-width:0}.pad #bIcon{font-size:18px;min-height:48px}
+.pad #panel{width:min(480px,92vw)}.pad #panel h3{font-size:20px}.pad #panel p{font-size:18px}.pad .chips button{font-size:18px;min-height:46px}.pad #kIn,.pad input[type=text]{font-size:20px}.pad .sw button{width:42px;min-height:42px}
+.pad .sl label{font-size:20px}.pad .sl p{min-height:50px}.pad .seg button{font-size:17.5px}.pad .books button{font-size:19px;padding:14px 16px}.pad .books small{font-size:17px}
+.pad #aName{font-size:clamp(36px,4vw,50px)}.pad #aTag{font-size:21px}.pad #aTw{font-size:18px}.pad #bHow{font-size:20px;min-height:50px}.pad #go{font-size:28px}.pad #pick i{width:25px;height:25px;font-size:16px;line-height:25px}
+.pad .nm{font-size:17px}.pad .say{font-size:18px}.pad .pop{font-size:22px}
+.pad #feed p,.pad body.touch #feed p{font-size:17px;max-width:min(360px,calc(100vw - 260px))}.pad #left{font-size:19px}.pad #left b{font-size:27px}.pad #domeT{font-size:18px;justify-self:end}
+.pad #banner b{font-size:clamp(32px,3.8vw,44px)}.pad #banner span{font-size:22px}.pad #tip,.pad body.touch #tip{font-size:20px}.pad body.touch #tip{top:calc(var(--st) + 182px)}.pad .crafting #banner,.pad .crafting #tip{visibility:hidden}.pad #helpTabs{flex:none}
+.pad #glow{grid-template-columns:30px 1fr 50px}.pad #glow em{font-size:23px}.pad #crowd{font-size:18px}.pad #buffs span{font-size:17px}.pad body.touch #bl{top:calc(var(--st) + 62px);width:min(270px,40vw)}
+.pad #arrows span,.pad #tArrow span{font-size:16px}.pad #tArrow{width:64px;height:64px}.pad #got p,.pad body.touch #got p{font-size:18px}.pad #stock,.pad body.touch #stock{font-size:19px}.pad #bCraft{font-size:20px;min-height:50px}
+.pad body.touch #br{top:calc(var(--st) + 246px)}.pad body.touch #craft{top:calc(var(--st) + 246px);right:calc(var(--sr) + 200px)}.pad body.touch #got{top:calc(var(--st) + 342px)}
+.pad #craft{width:350px}.pad body.touch #craft{width:300px}.pad #craft button{font-size:20px;padding:11px 15px}.pad #craft small{font-size:17.5px}.pad #act{font-size:21px;min-height:58px}
+.pad .sheet>div{width:min(780px,100%)}.pad .sheet h2{font-size:40px}.pad #pauseIn{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}.pad #pauseIn h3{font-size:20px}.pad #pauseIn p{font-size:18px}
+.pad #help>div{width:min(1080px,100%)}.pad #helpGoal{font-size:20px}.pad #helpIn b{font-size:20px}.pad #helpIn p{font-size:18px}.pad #helpIn h3{font-size:23px}.pad .pill{font-size:17px}.pad .key{font-size:17px}.pad #helpIn ul{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}.pad #helpIn .four{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.pad #icon>div{width:min(600px,100%)}.pad #icon h2{font-size:36px}.pad #iconIn p{font-size:20px}.pad #iconIn #iconN{font-size:18px}.pad #iconL li{font-size:21px}.pad #iconL small{font-size:18px}.pad #icon #iconX{font-size:23px}
+.pad #out h2{font-size:34px}.pad #out p{font-size:20px}.pad #out button{font-size:20px;min-height:52px}
+.pad #end article{width:min(720px,100%)}.pad #eP{font-size:22px}.pad #eS dt{font-size:17px}.pad #eS dd{font-size:30px}.pad #eB span{font-size:18px}.pad #page label{font-size:18px}.pad #pT{font-size:29px}.pad #pX{font-size:20px;height:min(34dvh,400px)}.pad #pN{font-size:20px}.pad #eN{font-size:18px}.pad #end button{font-size:20px;min-height:52px}
+@media(max-width:1180px){.pad #go{font-size:26px}.pad #logo{width:38vw}}
+@media(max-width:980px){.pad #logo{width:31vw}.pad #hello{font-size:19px;overflow-wrap:anywhere}.pad #tabs{gap:6px}.pad #tabs button{min-width:0;padding:10px 10px;font-size:17.5px}.pad #tabs .fs{padding:0}.pad #panel{max-height:calc(100dvh - 400px)}.pad #pick{max-width:none}.pad body.touch #banner{top:calc(var(--st) + 182px)}}
+@media(max-width:1100px){.pad body.touch #craft{top:calc(var(--st) + 4px);right:calc(var(--sr) + 164px);width:275px}}
+@media(max-height:800px){.pad #pX{height:min(30dvh,240px)}.pad #got p:nth-last-child(n+4){display:none}}
+@media(max-height:690px){.pad #banner b{font-size:36px}.pad body.touch #got{top:calc(var(--st) + 281px);right:calc(var(--sr) + 128px)}}
+@media(max-width:980px){.pad body:not(.touch) #act{bottom:calc(var(--sb) + 290px)}.pad body:not(.touch) #banner{top:calc(var(--st) + 182px)}.pad body:not(.touch) #tip{bottom:auto;top:calc(var(--st) + 182px);max-width:calc(100vw - 380px)}}
+
 </style>
 </head>
 <body class="boot">
@@ -320,6 +347,10 @@ window.GD = window.GD || {};
   G.isTouch = matchMedia('(pointer: coarse)').matches || (navigator.maxTouchPoints > 1 && !matchMedia('(pointer: fine)').matches);
   // An iPhone or an iPad, whatever the browser calls itself: only Safari on a touch screen knows this setting, and every browser there is Safari inside
   G.ios = !!(window.CSS && CSS.supports && CSS.supports('-webkit-touch-callout', 'none'));
+
+  // A tablet, also with a keyboard case: bigger text there (style.css, the last part). No phone is this high when held sideways, and an iPad app squeezed to a narrow strip counts as a phone
+  G.pad = () => { if (/^(INPUT|TEXTAREA)$/.test((document.activeElement || '').tagName)) return; /* an open keyboard makes some windows lower */ document.documentElement.classList.toggle('pad', (G.isTouch || G.ios) && innerWidth >= 700 && innerHeight >= 560); };
+  G.pad(); addEventListener('resize', G.pad); addEventListener('focusout', () => setTimeout(G.pad, 400));
 
   G.cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 })();
@@ -2442,7 +2473,7 @@ void main(){ vec2 uv=gl_FragCoord.xy/uRes; float zs=linZ(texture2D(tD,uv).r); if
     // Change one word and the story is kept, so Play again can never throw her writing away
     keepUp() { clearTimeout(this.kt); this.kt = setTimeout(() => this.keepNow(), 350); },
     keepNow() { if (!this.kt) return; clearTimeout(this.kt); this.kt = 0; this.saveTale(); },
-    pause(on) { const g = G.game; if (!g || g.state === 'menu' || g.shown || g.rush) return; if (on && g.state === 'over') return this.results(g); if (on === G.paused) return; G.paused = on; $('pause').hidden = !on; if (on) { delete $('bQuit').dataset.y; $('bQuit').textContent = g.youOut ? 'See how it went' : 'Leave match'; G.freeMouse(); const P = $('pauseIn'); P.innerHTML = `<div>${this.sliderHTML('p')}</div><div>${this.gfxHTML()}</div>`; this.bindSliders(P); this.bindGfx(P); $('pause').scrollTop = 0; /* it would open where she had scrolled to last time */ G.input.fire = G.input.tap = false; } else { if (!G.input.touch && !g.youOut) G.lockMouse(); /* once she has burst for good the pointer has buttons to press */ G.full.again(); } G.audio && G.audio.duck(on); },
+    pause(on) { const g = G.game; if (!g || g.state === 'menu' || g.shown || g.rush) return; if (on && g.state === 'over') return this.results(g); if (on === G.paused) return; G.paused = on; $('pause').hidden = !on; if (on) { this.craftClose(); /* or the next Esc would close that list, behind the page, and not go on */ delete $('bQuit').dataset.y; $('bQuit').textContent = g.youOut ? 'See how it went' : 'Leave match'; G.freeMouse(); const P = $('pauseIn'); P.innerHTML = `<div>${this.sliderHTML('p')}</div><div>${this.gfxHTML()}</div>`; this.bindSliders(P); this.bindGfx(P); $('pause').scrollTop = 0; /* it would open where she had scrolled to last time */ G.input.fire = G.input.tap = false; } else { if (!G.input.touch && !g.youOut) G.lockMouse(); /* once she has burst for good the pointer has buttons to press */ G.full.again(); } G.audio && G.audio.duck(on); },
     back() { if (!$('icon').hidden) return this.iconClose(); if (!$('help').hidden) return this.helpClose(); if (this.craftOpen) return this.craftClose(); if (document.body.dataset.s === 'menu') { if (this.tab) this.panel(this.tab); return; } this.pause(!G.paused); },
 
     /* ---------- every frame ---------- */
